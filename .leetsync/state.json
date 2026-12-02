@@ -1,9 +1,9 @@
 {
   "v": 1,
-  "updatedAt": 1796243493568,
+  "updatedAt": 1796243697085,
   "devices": {
     "b3e85d48-e146-487b-888c-7346cbde996f": {
-      "lastSeen": 1796243492532
+      "lastSeen": 1796243695087
     }
   },
   "problems": {
@@ -25,7 +25,7 @@
         "Sliding Window"
       ],
       "title": "Longest Substring Without Repeating Characters",
-      "at": 1796243492532
+      "at": 1796243695087
     },
     "14": {
       "attempts": 1,
@@ -45,7 +45,7 @@
         "Trie"
       ],
       "title": "Longest Common Prefix",
-      "at": 1796243492532
+      "at": 1796243695087
     },
     "58": {
       "attempts": 1,
@@ -63,7 +63,7 @@
         "String"
       ],
       "title": "Length of Last Word",
-      "at": 1796243492532
+      "at": 1796243695087
     },
     "125": {
       "attempts": 1,
@@ -82,7 +82,27 @@
         "String"
       ],
       "title": "Valid Palindrome",
-      "at": 1796243492532
+      "at": 1796243695087
+    },
+    "242": {
+      "attempts": 1,
+      "bestMemory": "45.9 MB (Beats 43%)",
+      "bestRuntime": "5 ms (Beats 68%)",
+      "date": "2026-12-02",
+      "difficulty": "Easy",
+      "firstSolvedOn": "2026-12-02",
+      "folderName": "0242-Valid-Anagram",
+      "language": "Java",
+      "number": 242,
+      "slug": "valid-anagram",
+      "solutionCount": 1,
+      "tags": [
+        "Hash Table",
+        "String",
+        "Sorting"
+      ],
+      "title": "Valid Anagram",
+      "at": 1796243695087
     },
     "344": {
       "attempts": 1,
@@ -101,7 +121,7 @@
         "String"
       ],
       "title": "Reverse String",
-      "at": 1796243492532
+      "at": 1796243695087
     }
   },
   "achievements": {
@@ -115,7 +135,7 @@
   ],
   "bests": {
     "longestStreak": 1,
-    "pushes": 5
+    "pushes": 6
   },
   "identity": {
     "installId": "21e61949-d539-4114-949d-f48cf3e76ed3",
