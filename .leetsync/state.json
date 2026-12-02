@@ -1,9 +1,9 @@
 {
   "v": 1,
-  "updatedAt": 1796242325624,
+  "updatedAt": 1796242497150,
   "devices": {
     "b3e85d48-e146-487b-888c-7346cbde996f": {
-      "lastSeen": 1796242324051
+      "lastSeen": 1796242495067
     }
   },
   "problems": {
@@ -25,7 +25,27 @@
         "Sliding Window"
       ],
       "title": "Longest Substring Without Repeating Characters",
-      "at": 1796242324051
+      "at": 1796242495067
+    },
+    "14": {
+      "attempts": 1,
+      "bestMemory": "42.8 MB (Beats 60%)",
+      "bestRuntime": "4 ms (Beats 13%)",
+      "date": "2026-12-02",
+      "difficulty": "Easy",
+      "firstSolvedOn": "2026-12-02",
+      "folderName": "0014-Longest-Common-Prefix",
+      "language": "Java",
+      "number": 14,
+      "slug": "longest-common-prefix",
+      "solutionCount": 1,
+      "tags": [
+        "Array",
+        "String",
+        "Trie"
+      ],
+      "title": "Longest Common Prefix",
+      "at": 1796242495067
     },
     "125": {
       "attempts": 1,
@@ -44,7 +64,7 @@
         "String"
       ],
       "title": "Valid Palindrome",
-      "at": 1796242324051
+      "at": 1796242495067
     },
     "344": {
       "attempts": 1,
@@ -63,7 +83,7 @@
         "String"
       ],
       "title": "Reverse String",
-      "at": 1796242324051
+      "at": 1796242495067
     }
   },
   "achievements": {
@@ -76,7 +96,7 @@
   ],
   "bests": {
     "longestStreak": 1,
-    "pushes": 3
+    "pushes": 4
   },
   "identity": {
     "installId": "21e61949-d539-4114-949d-f48cf3e76ed3",
