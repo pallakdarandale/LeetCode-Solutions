@@ -1,0 +1,23 @@
+{
+  "v": 1,
+  "updatedAt": 1796222855794,
+  "devices": {
+    "b3e85d48-e146-487b-888c-7346cbde996f": {
+      "lastSeen": 1796222855388
+    }
+  },
+  "problems": {},
+  "achievements": {},
+  "sheets": {},
+  "days": [],
+  "bests": {
+    "longestStreak": 0,
+    "pushes": 0
+  },
+  "identity": {
+    "installId": "21e61949-d539-4114-949d-f48cf3e76ed3",
+    "at": 1796222395106,
+    "name": "Pallak",
+    "nameAt": 1796222802272
+  }
+}
