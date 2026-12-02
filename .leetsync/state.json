@@ -1,9 +1,9 @@
 {
   "v": 1,
-  "updatedAt": 1796240225562,
+  "updatedAt": 1796240396433,
   "devices": {
     "b3e85d48-e146-487b-888c-7346cbde996f": {
-      "lastSeen": 1796240225082
+      "lastSeen": 1796240395086
     }
   },
   "problems": {
@@ -25,7 +25,26 @@
         "Sliding Window"
       ],
       "title": "Longest Substring Without Repeating Characters",
-      "at": 1796240225082
+      "at": 1796240395086
+    },
+    "125": {
+      "attempts": 1,
+      "bestMemory": "43.9 MB (Beats 72%)",
+      "bestRuntime": "3 ms (Beats 85%)",
+      "date": "2026-12-02",
+      "difficulty": "Easy",
+      "firstSolvedOn": "2026-12-02",
+      "folderName": "0125-Valid-Palindrome",
+      "language": "Java",
+      "number": 125,
+      "slug": "valid-palindrome",
+      "solutionCount": 1,
+      "tags": [
+        "Two Pointers",
+        "String"
+      ],
+      "title": "Valid Palindrome",
+      "at": 1796240395086
     },
     "344": {
       "attempts": 1,
@@ -44,7 +63,7 @@
         "String"
       ],
       "title": "Reverse String",
-      "at": 1796240225082
+      "at": 1796240395086
     }
   },
   "achievements": {
@@ -57,7 +76,7 @@
   ],
   "bests": {
     "longestStreak": 1,
-    "pushes": 2
+    "pushes": 3
   },
   "identity": {
     "installId": "21e61949-d539-4114-949d-f48cf3e76ed3",
