@@ -1,18 +1,43 @@
 {
   "v": 1,
-  "updatedAt": 1796222855794,
+  "updatedAt": 1796222995512,
   "devices": {
     "b3e85d48-e146-487b-888c-7346cbde996f": {
-      "lastSeen": 1796222855388
+      "lastSeen": 1796222995079
     }
   },
-  "problems": {},
-  "achievements": {},
+  "problems": {
+    "3": {
+      "attempts": 1,
+      "bestMemory": "47.4 MB (Beats 58%)",
+      "bestRuntime": "67 ms (Beats 44%)",
+      "date": "2026-12-02",
+      "difficulty": "Medium",
+      "firstSolvedOn": "2026-12-02",
+      "folderName": "0003-Longest-Substring-Without-Repeating-Characters",
+      "language": "Java",
+      "number": 3,
+      "slug": "longest-substring-without-repeating-characters",
+      "solutionCount": 1,
+      "tags": [
+        "Hash Table",
+        "String",
+        "Sliding Window"
+      ],
+      "title": "Longest Substring Without Repeating Characters",
+      "at": 1796222995079
+    }
+  },
+  "achievements": {
+    "first_blood": 1796222870271
+  },
   "sheets": {},
-  "days": [],
+  "days": [
+    "2026-12-02"
+  ],
   "bests": {
-    "longestStreak": 0,
-    "pushes": 0
+    "longestStreak": 1,
+    "pushes": 1
   },
   "identity": {
     "installId": "21e61949-d539-4114-949d-f48cf3e76ed3",
