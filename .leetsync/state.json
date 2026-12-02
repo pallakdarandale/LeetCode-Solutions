@@ -1,9 +1,9 @@
 {
   "v": 1,
-  "updatedAt": 1796240095515,
+  "updatedAt": 1796240225562,
   "devices": {
     "b3e85d48-e146-487b-888c-7346cbde996f": {
-      "lastSeen": 1796240095072
+      "lastSeen": 1796240225082
     }
   },
   "problems": {
@@ -25,7 +25,7 @@
         "Sliding Window"
       ],
       "title": "Longest Substring Without Repeating Characters",
-      "at": 1796240095072
+      "at": 1796240225082
     },
     "344": {
       "attempts": 1,
@@ -44,7 +44,7 @@
         "String"
       ],
       "title": "Reverse String",
-      "at": 1796240095072
+      "at": 1796240225082
     }
   },
   "achievements": {
