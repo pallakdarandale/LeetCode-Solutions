@@ -1,9 +1,9 @@
 {
   "v": 1,
-  "updatedAt": 1796239253505,
+  "updatedAt": 1796239495538,
   "devices": {
     "b3e85d48-e146-487b-888c-7346cbde996f": {
-      "lastSeen": 1796239253101
+      "lastSeen": 1796239495078
     }
   },
   "problems": {
@@ -25,7 +25,26 @@
         "Sliding Window"
       ],
       "title": "Longest Substring Without Repeating Characters",
-      "at": 1796239253101
+      "at": 1796239495078
+    },
+    "344": {
+      "attempts": 1,
+      "bestMemory": "47.8 MB (Beats 67%)",
+      "bestRuntime": "1 ms (Beats 78%)",
+      "date": "2026-12-02",
+      "difficulty": "Easy",
+      "firstSolvedOn": "2026-12-02",
+      "folderName": "0344-Reverse-String",
+      "language": "Java",
+      "number": 344,
+      "slug": "reverse-string",
+      "solutionCount": 1,
+      "tags": [
+        "Two Pointers",
+        "String"
+      ],
+      "title": "Reverse String",
+      "at": 1796239495078
     }
   },
   "achievements": {
@@ -38,7 +57,7 @@
   ],
   "bests": {
     "longestStreak": 1,
-    "pushes": 1
+    "pushes": 2
   },
   "identity": {
     "installId": "21e61949-d539-4114-949d-f48cf3e76ed3",
