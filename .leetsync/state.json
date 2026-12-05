@@ -1,9 +1,9 @@
 {
   "v": 1,
-  "updatedAt": 1796475751548,
+  "updatedAt": 1796476016627,
   "devices": {
     "b3e85d48-e146-487b-888c-7346cbde996f": {
-      "lastSeen": 1796475751132
+      "lastSeen": 1796476016123
     }
   },
   "problems": {
@@ -25,7 +25,27 @@
         "Sliding Window"
       ],
       "title": "Longest Substring Without Repeating Characters",
-      "at": 1796475751132
+      "at": 1796476016123
+    },
+    "13": {
+      "attempts": 1,
+      "bestMemory": "46 MB (Beats 52%)",
+      "bestRuntime": "6 ms (Beats 70%)",
+      "date": "2026-12-05",
+      "difficulty": "Easy",
+      "firstSolvedOn": "2026-12-05",
+      "folderName": "0013-Roman-to-Integer",
+      "language": "Java",
+      "number": 13,
+      "slug": "roman-to-integer",
+      "solutionCount": 1,
+      "tags": [
+        "Hash Table",
+        "Math",
+        "String"
+      ],
+      "title": "Roman to Integer",
+      "at": 1796476016123
     },
     "14": {
       "attempts": 1,
@@ -45,7 +65,7 @@
         "Trie"
       ],
       "title": "Longest Common Prefix",
-      "at": 1796475751132
+      "at": 1796476016123
     },
     "58": {
       "attempts": 1,
@@ -63,7 +83,7 @@
         "String"
       ],
       "title": "Length of Last Word",
-      "at": 1796475751132
+      "at": 1796476016123
     },
     "125": {
       "attempts": 1,
@@ -82,7 +102,7 @@
         "String"
       ],
       "title": "Valid Palindrome",
-      "at": 1796475751132
+      "at": 1796476016123
     },
     "151": {
       "attempts": 1,
@@ -101,7 +121,7 @@
         "String"
       ],
       "title": "Reverse Words in a String",
-      "at": 1796475751132
+      "at": 1796476016123
     },
     "242": {
       "attempts": 1,
@@ -121,7 +141,7 @@
         "Sorting"
       ],
       "title": "Valid Anagram",
-      "at": 1796475751132
+      "at": 1796476016123
     },
     "344": {
       "attempts": 1,
@@ -140,7 +160,7 @@
         "String"
       ],
       "title": "Reverse String",
-      "at": 1796475751132
+      "at": 1796476016123
     },
     "387": {
       "attempts": 2,
@@ -161,7 +181,7 @@
         "Counting"
       ],
       "title": "First Unique Character in a String",
-      "at": 1796475751132
+      "at": 1796476016123
     }
   },
   "achievements": {
@@ -174,11 +194,12 @@
   "days": [
     "2026-12-02",
     "2026-12-03",
-    "2026-12-04"
+    "2026-12-04",
+    "2026-12-05"
   ],
   "bests": {
-    "longestStreak": 3,
-    "pushes": 8
+    "longestStreak": 4,
+    "pushes": 9
   },
   "identity": {
     "installId": "21e61949-d539-4114-949d-f48cf3e76ed3",
