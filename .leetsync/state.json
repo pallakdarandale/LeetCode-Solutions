@@ -1,9 +1,9 @@
 {
   "v": 1,
-  "updatedAt": 1796667716439,
+  "updatedAt": 1796668016577,
   "devices": {
     "b3e85d48-e146-487b-888c-7346cbde996f": {
-      "lastSeen": 1796667716069
+      "lastSeen": 1796668016122
     }
   },
   "problems": {
@@ -25,7 +25,7 @@
         "Sliding Window"
       ],
       "title": "Longest Substring Without Repeating Characters",
-      "at": 1796667716069
+      "at": 1796668016122
     },
     "13": {
       "attempts": 1,
@@ -45,7 +45,7 @@
         "String"
       ],
       "title": "Roman to Integer",
-      "at": 1796667716069
+      "at": 1796668016122
     },
     "14": {
       "attempts": 1,
@@ -65,7 +65,7 @@
         "Trie"
       ],
       "title": "Longest Common Prefix",
-      "at": 1796667716069
+      "at": 1796668016122
     },
     "58": {
       "attempts": 1,
@@ -83,7 +83,7 @@
         "String"
       ],
       "title": "Length of Last Word",
-      "at": 1796667716069
+      "at": 1796668016122
     },
     "125": {
       "attempts": 1,
@@ -102,7 +102,7 @@
         "String"
       ],
       "title": "Valid Palindrome",
-      "at": 1796667716069
+      "at": 1796668016122
     },
     "151": {
       "attempts": 1,
@@ -121,7 +121,7 @@
         "String"
       ],
       "title": "Reverse Words in a String",
-      "at": 1796667716069
+      "at": 1796668016122
     },
     "237": {
       "attempts": 1,
@@ -139,7 +139,7 @@
         "Linked List"
       ],
       "title": "Delete Node in a Linked List",
-      "at": 1796667716069
+      "at": 1796668016122
     },
     "242": {
       "attempts": 1,
@@ -159,7 +159,7 @@
         "Sorting"
       ],
       "title": "Valid Anagram",
-      "at": 1796667716069
+      "at": 1796668016122
     },
     "344": {
       "attempts": 1,
@@ -178,7 +178,7 @@
         "String"
       ],
       "title": "Reverse String",
-      "at": 1796667716069
+      "at": 1796668016122
     },
     "387": {
       "attempts": 2,
@@ -199,7 +199,7 @@
         "Counting"
       ],
       "title": "First Unique Character in a String",
-      "at": 1796667716069
+      "at": 1796668016122
     },
     "707": {
       "attempts": 1,
@@ -218,7 +218,26 @@
         "Design"
       ],
       "title": "Design Linked List",
-      "at": 1796667716069
+      "at": 1796668016122
+    },
+    "876": {
+      "attempts": 1,
+      "bestMemory": "42.3 MB (Beats 61%)",
+      "bestRuntime": "0 ms (Beats 100%)",
+      "date": "2026-12-07",
+      "difficulty": "Easy",
+      "firstSolvedOn": "2026-12-07",
+      "folderName": "0876-Middle-of-the-Linked-List",
+      "language": "Java",
+      "number": 876,
+      "slug": "middle-of-the-linked-list",
+      "solutionCount": 1,
+      "tags": [
+        "Linked List",
+        "Two Pointers"
+      ],
+      "title": "Middle of the Linked List",
+      "at": 1796668016122
     }
   },
   "achievements": {
@@ -238,7 +257,7 @@
   ],
   "bests": {
     "longestStreak": 4,
-    "pushes": 11
+    "pushes": 12
   },
   "identity": {
     "installId": "21e61949-d539-4114-949d-f48cf3e76ed3",
