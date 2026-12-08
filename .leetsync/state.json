@@ -1,9 +1,9 @@
 {
   "v": 1,
-  "updatedAt": 1796765448128,
+  "updatedAt": 1796765517245,
   "devices": {
     "b3e85d48-e146-487b-888c-7346cbde996f": {
-      "lastSeen": 1796765446459
+      "lastSeen": 1796765516110
     }
   },
   "problems": {
@@ -25,7 +25,7 @@
         "Sliding Window"
       ],
       "title": "Longest Substring Without Repeating Characters",
-      "at": 1796765446459
+      "at": 1796765516110
     },
     "13": {
       "attempts": 1,
@@ -45,7 +45,7 @@
         "String"
       ],
       "title": "Roman to Integer",
-      "at": 1796765446459
+      "at": 1796765516110
     },
     "14": {
       "attempts": 1,
@@ -65,7 +65,7 @@
         "Trie"
       ],
       "title": "Longest Common Prefix",
-      "at": 1796765446459
+      "at": 1796765516110
     },
     "58": {
       "attempts": 1,
@@ -83,7 +83,7 @@
         "String"
       ],
       "title": "Length of Last Word",
-      "at": 1796765446459
+      "at": 1796765516110
     },
     "125": {
       "attempts": 1,
@@ -102,7 +102,28 @@
         "String"
       ],
       "title": "Valid Palindrome",
-      "at": 1796765446459
+      "at": 1796765516110
+    },
+    "141": {
+      "attempts": 1,
+      "bestMemory": "46.3 MB (Beats 59%)",
+      "bestRuntime": "0 ms (Beats 100%)",
+      "date": "2026-12-08",
+      "difficulty": "Easy",
+      "firstSolvedOn": "2026-12-08",
+      "folderName": "0141-Linked-List-Cycle",
+      "language": "Java",
+      "number": 141,
+      "slug": "linked-list-cycle",
+      "solutionCount": 1,
+      "tags": [
+        "Hash Table",
+        "Linked List",
+        "Two Pointers",
+        "Floyd's Cycle Finding Algorithm"
+      ],
+      "title": "Linked List Cycle",
+      "at": 1796765516110
     },
     "151": {
       "attempts": 1,
@@ -121,7 +142,7 @@
         "String"
       ],
       "title": "Reverse Words in a String",
-      "at": 1796765446459
+      "at": 1796765516110
     },
     "237": {
       "attempts": 1,
@@ -139,7 +160,7 @@
         "Linked List"
       ],
       "title": "Delete Node in a Linked List",
-      "at": 1796765446459
+      "at": 1796765516110
     },
     "242": {
       "attempts": 1,
@@ -159,7 +180,7 @@
         "Sorting"
       ],
       "title": "Valid Anagram",
-      "at": 1796765446459
+      "at": 1796765516110
     },
     "344": {
       "attempts": 1,
@@ -178,7 +199,7 @@
         "String"
       ],
       "title": "Reverse String",
-      "at": 1796765446459
+      "at": 1796765516110
     },
     "387": {
       "attempts": 2,
@@ -199,7 +220,7 @@
         "Counting"
       ],
       "title": "First Unique Character in a String",
-      "at": 1796765446459
+      "at": 1796765516110
     },
     "707": {
       "attempts": 1,
@@ -218,7 +239,7 @@
         "Design"
       ],
       "title": "Design Linked List",
-      "at": 1796765446459
+      "at": 1796765516110
     },
     "876": {
       "attempts": 1,
@@ -237,7 +258,7 @@
         "Two Pointers"
       ],
       "title": "Middle of the Linked List",
-      "at": 1796765446459
+      "at": 1796765516110
     },
     "2095": {
       "attempts": 2,
@@ -256,7 +277,7 @@
         "Two Pointers"
       ],
       "title": "Delete the Middle Node of a Linked List",
-      "at": 1796765446459
+      "at": 1796765516110
     },
     "2256": {
       "attempts": 1,
@@ -275,7 +296,7 @@
         "Prefix Sum"
       ],
       "title": "Minimum Average Difference",
-      "at": 1796765446459
+      "at": 1796765516110
     }
   },
   "achievements": {
@@ -296,7 +317,7 @@
   ],
   "bests": {
     "longestStreak": 4,
-    "pushes": 14
+    "pushes": 15
   },
   "identity": {
     "installId": "21e61949-d539-4114-949d-f48cf3e76ed3",
