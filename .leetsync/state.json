@@ -1,9 +1,9 @@
 {
   "v": 1,
-  "updatedAt": 1796756066159,
+  "updatedAt": 1796756216651,
   "devices": {
     "b3e85d48-e146-487b-888c-7346cbde996f": {
-      "lastSeen": 1796756065592
+      "lastSeen": 1796756216121
     }
   },
   "problems": {
@@ -25,7 +25,7 @@
         "Sliding Window"
       ],
       "title": "Longest Substring Without Repeating Characters",
-      "at": 1796756065592
+      "at": 1796756216121
     },
     "13": {
       "attempts": 1,
@@ -45,7 +45,7 @@
         "String"
       ],
       "title": "Roman to Integer",
-      "at": 1796756065592
+      "at": 1796756216121
     },
     "14": {
       "attempts": 1,
@@ -65,7 +65,7 @@
         "Trie"
       ],
       "title": "Longest Common Prefix",
-      "at": 1796756065592
+      "at": 1796756216121
     },
     "58": {
       "attempts": 1,
@@ -83,7 +83,7 @@
         "String"
       ],
       "title": "Length of Last Word",
-      "at": 1796756065592
+      "at": 1796756216121
     },
     "125": {
       "attempts": 1,
@@ -102,7 +102,7 @@
         "String"
       ],
       "title": "Valid Palindrome",
-      "at": 1796756065592
+      "at": 1796756216121
     },
     "151": {
       "attempts": 1,
@@ -121,7 +121,7 @@
         "String"
       ],
       "title": "Reverse Words in a String",
-      "at": 1796756065592
+      "at": 1796756216121
     },
     "237": {
       "attempts": 1,
@@ -139,7 +139,7 @@
         "Linked List"
       ],
       "title": "Delete Node in a Linked List",
-      "at": 1796756065592
+      "at": 1796756216121
     },
     "242": {
       "attempts": 1,
@@ -159,7 +159,7 @@
         "Sorting"
       ],
       "title": "Valid Anagram",
-      "at": 1796756065592
+      "at": 1796756216121
     },
     "344": {
       "attempts": 1,
@@ -178,7 +178,7 @@
         "String"
       ],
       "title": "Reverse String",
-      "at": 1796756065592
+      "at": 1796756216121
     },
     "387": {
       "attempts": 2,
@@ -199,7 +199,7 @@
         "Counting"
       ],
       "title": "First Unique Character in a String",
-      "at": 1796756065592
+      "at": 1796756216121
     },
     "707": {
       "attempts": 1,
@@ -218,7 +218,7 @@
         "Design"
       ],
       "title": "Design Linked List",
-      "at": 1796756065592
+      "at": 1796756216121
     },
     "876": {
       "attempts": 1,
@@ -237,7 +237,7 @@
         "Two Pointers"
       ],
       "title": "Middle of the Linked List",
-      "at": 1796756065592
+      "at": 1796756216121
     },
     "2095": {
       "attempts": 2,
@@ -256,7 +256,26 @@
         "Two Pointers"
       ],
       "title": "Delete the Middle Node of a Linked List",
-      "at": 1796756065592
+      "at": 1796756216121
+    },
+    "2256": {
+      "attempts": 1,
+      "bestMemory": "92.4 MB (Beats 43%)",
+      "bestRuntime": "5 ms (Beats 92%)",
+      "date": "2026-12-08",
+      "difficulty": "Medium",
+      "firstSolvedOn": "2026-12-08",
+      "folderName": "2256-Minimum-Average-Difference",
+      "language": "Java",
+      "number": 2256,
+      "slug": "minimum-average-difference",
+      "solutionCount": 1,
+      "tags": [
+        "Array",
+        "Prefix Sum"
+      ],
+      "title": "Minimum Average Difference",
+      "at": 1796756216121
     }
   },
   "achievements": {
@@ -272,11 +291,12 @@
     "2026-12-03",
     "2026-12-04",
     "2026-12-05",
-    "2026-12-07"
+    "2026-12-07",
+    "2026-12-08"
   ],
   "bests": {
     "longestStreak": 4,
-    "pushes": 13
+    "pushes": 14
   },
   "identity": {
     "installId": "21e61949-d539-4114-949d-f48cf3e76ed3",
