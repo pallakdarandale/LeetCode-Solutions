@@ -1,9 +1,9 @@
 {
   "v": 1,
-  "updatedAt": 1796813438278,
+  "updatedAt": 1796813516614,
   "devices": {
     "b3e85d48-e146-487b-888c-7346cbde996f": {
-      "lastSeen": 1796813437652
+      "lastSeen": 1796813516122
     }
   },
   "problems": {
@@ -25,7 +25,7 @@
         "Sliding Window"
       ],
       "title": "Longest Substring Without Repeating Characters",
-      "at": 1796813437652
+      "at": 1796813516122
     },
     "13": {
       "attempts": 1,
@@ -45,7 +45,7 @@
         "String"
       ],
       "title": "Roman to Integer",
-      "at": 1796813437652
+      "at": 1796813516122
     },
     "14": {
       "attempts": 1,
@@ -65,7 +65,26 @@
         "Trie"
       ],
       "title": "Longest Common Prefix",
-      "at": 1796813437652
+      "at": 1796813516122
+    },
+    "19": {
+      "attempts": 2,
+      "bestMemory": "42.7 MB (Beats 87%)",
+      "bestRuntime": "0 ms (Beats 100%)",
+      "date": "2026-12-09",
+      "difficulty": "Medium",
+      "firstSolvedOn": "2026-12-09",
+      "folderName": "0019-Remove-Nth-Node-From-End-of-List",
+      "language": "Java",
+      "number": 19,
+      "slug": "remove-nth-node-from-end-of-list",
+      "solutionCount": 1,
+      "tags": [
+        "Linked List",
+        "Two Pointers"
+      ],
+      "title": "Remove Nth Node From End of List",
+      "at": 1796813516122
     },
     "58": {
       "attempts": 1,
@@ -83,7 +102,7 @@
         "String"
       ],
       "title": "Length of Last Word",
-      "at": 1796813437652
+      "at": 1796813516122
     },
     "125": {
       "attempts": 1,
@@ -102,7 +121,7 @@
         "String"
       ],
       "title": "Valid Palindrome",
-      "at": 1796813437652
+      "at": 1796813516122
     },
     "141": {
       "attempts": 1,
@@ -123,7 +142,7 @@
         "Floyd's Cycle Finding Algorithm"
       ],
       "title": "Linked List Cycle",
-      "at": 1796813437652
+      "at": 1796813516122
     },
     "151": {
       "attempts": 1,
@@ -142,7 +161,7 @@
         "String"
       ],
       "title": "Reverse Words in a String",
-      "at": 1796813437652
+      "at": 1796813516122
     },
     "237": {
       "attempts": 1,
@@ -160,7 +179,7 @@
         "Linked List"
       ],
       "title": "Delete Node in a Linked List",
-      "at": 1796813437652
+      "at": 1796813516122
     },
     "242": {
       "attempts": 1,
@@ -180,7 +199,7 @@
         "Sorting"
       ],
       "title": "Valid Anagram",
-      "at": 1796813437652
+      "at": 1796813516122
     },
     "344": {
       "attempts": 1,
@@ -199,7 +218,7 @@
         "String"
       ],
       "title": "Reverse String",
-      "at": 1796813437652
+      "at": 1796813516122
     },
     "387": {
       "attempts": 2,
@@ -220,7 +239,7 @@
         "Counting"
       ],
       "title": "First Unique Character in a String",
-      "at": 1796813437652
+      "at": 1796813516122
     },
     "707": {
       "attempts": 1,
@@ -239,7 +258,7 @@
         "Design"
       ],
       "title": "Design Linked List",
-      "at": 1796813437652
+      "at": 1796813516122
     },
     "876": {
       "attempts": 1,
@@ -258,7 +277,7 @@
         "Two Pointers"
       ],
       "title": "Middle of the Linked List",
-      "at": 1796813437652
+      "at": 1796813516122
     },
     "2095": {
       "attempts": 2,
@@ -277,7 +296,7 @@
         "Two Pointers"
       ],
       "title": "Delete the Middle Node of a Linked List",
-      "at": 1796813437652
+      "at": 1796813516122
     },
     "2256": {
       "attempts": 1,
@@ -296,7 +315,7 @@
         "Prefix Sum"
       ],
       "title": "Minimum Average Difference",
-      "at": 1796813437652
+      "at": 1796813516122
     }
   },
   "achievements": {
@@ -313,11 +332,12 @@
     "2026-12-04",
     "2026-12-05",
     "2026-12-07",
-    "2026-12-08"
+    "2026-12-08",
+    "2026-12-09"
   ],
   "bests": {
     "longestStreak": 4,
-    "pushes": 15
+    "pushes": 16
   },
   "identity": {
     "installId": "21e61949-d539-4114-949d-f48cf3e76ed3",
