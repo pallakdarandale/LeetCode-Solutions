@@ -1,9 +1,9 @@
 {
   "v": 1,
-  "updatedAt": 1796816308486,
+  "updatedAt": 1796816516627,
   "devices": {
     "b3e85d48-e146-487b-888c-7346cbde996f": {
-      "lastSeen": 1796816308030
+      "lastSeen": 1796816516142
     }
   },
   "problems": {
@@ -25,7 +25,7 @@
         "Sliding Window"
       ],
       "title": "Longest Substring Without Repeating Characters",
-      "at": 1796816308030
+      "at": 1796816516142
     },
     "13": {
       "attempts": 1,
@@ -45,7 +45,7 @@
         "String"
       ],
       "title": "Roman to Integer",
-      "at": 1796816308030
+      "at": 1796816516142
     },
     "14": {
       "attempts": 1,
@@ -65,7 +65,7 @@
         "Trie"
       ],
       "title": "Longest Common Prefix",
-      "at": 1796816308030
+      "at": 1796816516142
     },
     "19": {
       "attempts": 4,
@@ -84,7 +84,7 @@
         "Two Pointers"
       ],
       "title": "Remove Nth Node From End of List",
-      "at": 1796816308030
+      "at": 1796816516142
     },
     "58": {
       "attempts": 1,
@@ -102,7 +102,7 @@
         "String"
       ],
       "title": "Length of Last Word",
-      "at": 1796816308030
+      "at": 1796816516142
     },
     "125": {
       "attempts": 1,
@@ -121,7 +121,7 @@
         "String"
       ],
       "title": "Valid Palindrome",
-      "at": 1796816308030
+      "at": 1796816516142
     },
     "141": {
       "attempts": 1,
@@ -142,7 +142,7 @@
         "Floyd's Cycle Finding Algorithm"
       ],
       "title": "Linked List Cycle",
-      "at": 1796816308030
+      "at": 1796816516142
     },
     "151": {
       "attempts": 1,
@@ -161,7 +161,27 @@
         "String"
       ],
       "title": "Reverse Words in a String",
-      "at": 1796816308030
+      "at": 1796816516142
+    },
+    "160": {
+      "attempts": 1,
+      "bestMemory": "51.9 MB (Beats 94%)",
+      "bestRuntime": "1 ms (Beats 100%)",
+      "date": "2026-12-09",
+      "difficulty": "Easy",
+      "firstSolvedOn": "2026-12-09",
+      "folderName": "0160-Intersection-of-Two-Linked-Lists",
+      "language": "Java",
+      "number": 160,
+      "slug": "intersection-of-two-linked-lists",
+      "solutionCount": 1,
+      "tags": [
+        "Hash Table",
+        "Linked List",
+        "Two Pointers"
+      ],
+      "title": "Intersection of Two Linked Lists",
+      "at": 1796816516142
     },
     "237": {
       "attempts": 1,
@@ -179,7 +199,7 @@
         "Linked List"
       ],
       "title": "Delete Node in a Linked List",
-      "at": 1796816308030
+      "at": 1796816516142
     },
     "242": {
       "attempts": 1,
@@ -199,7 +219,7 @@
         "Sorting"
       ],
       "title": "Valid Anagram",
-      "at": 1796816308030
+      "at": 1796816516142
     },
     "344": {
       "attempts": 1,
@@ -218,7 +238,7 @@
         "String"
       ],
       "title": "Reverse String",
-      "at": 1796816308030
+      "at": 1796816516142
     },
     "387": {
       "attempts": 2,
@@ -239,7 +259,7 @@
         "Counting"
       ],
       "title": "First Unique Character in a String",
-      "at": 1796816308030
+      "at": 1796816516142
     },
     "707": {
       "attempts": 1,
@@ -258,7 +278,7 @@
         "Design"
       ],
       "title": "Design Linked List",
-      "at": 1796816308030
+      "at": 1796816516142
     },
     "876": {
       "attempts": 1,
@@ -277,7 +297,7 @@
         "Two Pointers"
       ],
       "title": "Middle of the Linked List",
-      "at": 1796816308030
+      "at": 1796816516142
     },
     "2095": {
       "attempts": 2,
@@ -296,7 +316,7 @@
         "Two Pointers"
       ],
       "title": "Delete the Middle Node of a Linked List",
-      "at": 1796816308030
+      "at": 1796816516142
     },
     "2256": {
       "attempts": 1,
@@ -315,12 +335,13 @@
         "Prefix Sum"
       ],
       "title": "Minimum Average Difference",
-      "at": 1796816308030
+      "at": 1796816516142
     }
   },
   "achievements": {
     "bookworm": 1796242954839,
     "deca": 1796662765811,
+    "easy_rider": 1796816322731,
     "first_blood": 1796222870271,
     "night_owl": 1796236496849,
     "on_fire": 1796418156295
@@ -337,7 +358,7 @@
   ],
   "bests": {
     "longestStreak": 4,
-    "pushes": 18
+    "pushes": 19
   },
   "identity": {
     "installId": "21e61949-d539-4114-949d-f48cf3e76ed3",
