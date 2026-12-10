@@ -1,9 +1,9 @@
 {
   "v": 1,
-  "updatedAt": 1796892357179,
+  "updatedAt": 1796892416581,
   "devices": {
     "b3e85d48-e146-487b-888c-7346cbde996f": {
-      "lastSeen": 1796892356647
+      "lastSeen": 1796892416130
     }
   },
   "problems": {
@@ -25,7 +25,7 @@
         "Sliding Window"
       ],
       "title": "Longest Substring Without Repeating Characters",
-      "at": 1796892356647
+      "at": 1796892416130
     },
     "13": {
       "attempts": 1,
@@ -45,7 +45,7 @@
         "String"
       ],
       "title": "Roman to Integer",
-      "at": 1796892356647
+      "at": 1796892416130
     },
     "14": {
       "attempts": 1,
@@ -65,7 +65,7 @@
         "Trie"
       ],
       "title": "Longest Common Prefix",
-      "at": 1796892356647
+      "at": 1796892416130
     },
     "19": {
       "attempts": 4,
@@ -84,7 +84,7 @@
         "Two Pointers"
       ],
       "title": "Remove Nth Node From End of List",
-      "at": 1796892356647
+      "at": 1796892416130
     },
     "58": {
       "attempts": 1,
@@ -102,7 +102,7 @@
         "String"
       ],
       "title": "Length of Last Word",
-      "at": 1796892356647
+      "at": 1796892416130
     },
     "125": {
       "attempts": 1,
@@ -121,7 +121,7 @@
         "String"
       ],
       "title": "Valid Palindrome",
-      "at": 1796892356647
+      "at": 1796892416130
     },
     "141": {
       "attempts": 1,
@@ -142,7 +142,28 @@
         "Floyd's Cycle Finding Algorithm"
       ],
       "title": "Linked List Cycle",
-      "at": 1796892356647
+      "at": 1796892416130
+    },
+    "142": {
+      "attempts": 1,
+      "bestMemory": "46.1 MB (Beats 55%)",
+      "bestRuntime": "0 ms (Beats 100%)",
+      "date": "2026-12-10",
+      "difficulty": "Medium",
+      "firstSolvedOn": "2026-12-10",
+      "folderName": "0142-Linked-List-Cycle-II",
+      "language": "Java",
+      "number": 142,
+      "slug": "linked-list-cycle-ii",
+      "solutionCount": 1,
+      "tags": [
+        "Hash Table",
+        "Linked List",
+        "Two Pointers",
+        "Floyd's Cycle Finding Algorithm"
+      ],
+      "title": "Linked List Cycle II",
+      "at": 1796892416130
     },
     "151": {
       "attempts": 1,
@@ -161,7 +182,7 @@
         "String"
       ],
       "title": "Reverse Words in a String",
-      "at": 1796892356647
+      "at": 1796892416130
     },
     "160": {
       "attempts": 1,
@@ -181,7 +202,7 @@
         "Two Pointers"
       ],
       "title": "Intersection of Two Linked Lists",
-      "at": 1796892356647
+      "at": 1796892416130
     },
     "237": {
       "attempts": 1,
@@ -199,7 +220,7 @@
         "Linked List"
       ],
       "title": "Delete Node in a Linked List",
-      "at": 1796892356647
+      "at": 1796892416130
     },
     "242": {
       "attempts": 1,
@@ -219,7 +240,7 @@
         "Sorting"
       ],
       "title": "Valid Anagram",
-      "at": 1796892356647
+      "at": 1796892416130
     },
     "344": {
       "attempts": 1,
@@ -238,7 +259,7 @@
         "String"
       ],
       "title": "Reverse String",
-      "at": 1796892356647
+      "at": 1796892416130
     },
     "387": {
       "attempts": 2,
@@ -259,7 +280,7 @@
         "Counting"
       ],
       "title": "First Unique Character in a String",
-      "at": 1796892356647
+      "at": 1796892416130
     },
     "707": {
       "attempts": 1,
@@ -278,7 +299,7 @@
         "Design"
       ],
       "title": "Design Linked List",
-      "at": 1796892356647
+      "at": 1796892416130
     },
     "876": {
       "attempts": 1,
@@ -297,7 +318,7 @@
         "Two Pointers"
       ],
       "title": "Middle of the Linked List",
-      "at": 1796892356647
+      "at": 1796892416130
     },
     "2095": {
       "attempts": 2,
@@ -316,7 +337,7 @@
         "Two Pointers"
       ],
       "title": "Delete the Middle Node of a Linked List",
-      "at": 1796892356647
+      "at": 1796892416130
     },
     "2256": {
       "attempts": 1,
@@ -335,7 +356,7 @@
         "Prefix Sum"
       ],
       "title": "Minimum Average Difference",
-      "at": 1796892356647
+      "at": 1796892416130
     }
   },
   "achievements": {
@@ -354,11 +375,12 @@
     "2026-12-05",
     "2026-12-07",
     "2026-12-08",
-    "2026-12-09"
+    "2026-12-09",
+    "2026-12-10"
   ],
   "bests": {
     "longestStreak": 4,
-    "pushes": 19
+    "pushes": 20
   },
   "identity": {
     "installId": "21e61949-d539-4114-949d-f48cf3e76ed3",
