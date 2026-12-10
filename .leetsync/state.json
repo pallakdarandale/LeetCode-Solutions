@@ -1,9 +1,9 @@
 {
   "v": 1,
-  "updatedAt": 1796932881929,
+  "updatedAt": 1796933217518,
   "devices": {
     "b3e85d48-e146-487b-888c-7346cbde996f": {
-      "lastSeen": 1796932880091
+      "lastSeen": 1796933216100
     }
   },
   "problems": {
@@ -25,7 +25,7 @@
         "Sliding Window"
       ],
       "title": "Longest Substring Without Repeating Characters",
-      "at": 1796932880091
+      "at": 1796933216100
     },
     "13": {
       "attempts": 1,
@@ -45,7 +45,7 @@
         "String"
       ],
       "title": "Roman to Integer",
-      "at": 1796932880091
+      "at": 1796933216100
     },
     "14": {
       "attempts": 1,
@@ -65,7 +65,7 @@
         "Trie"
       ],
       "title": "Longest Common Prefix",
-      "at": 1796932880091
+      "at": 1796933216100
     },
     "19": {
       "attempts": 4,
@@ -84,7 +84,7 @@
         "Two Pointers"
       ],
       "title": "Remove Nth Node From End of List",
-      "at": 1796932880091
+      "at": 1796933216100
     },
     "58": {
       "attempts": 1,
@@ -102,7 +102,25 @@
         "String"
       ],
       "title": "Length of Last Word",
-      "at": 1796932880091
+      "at": 1796933216100
+    },
+    "83": {
+      "attempts": 1,
+      "bestMemory": "44.9 MB (Beats 52%)",
+      "bestRuntime": "0 ms (Beats 100%)",
+      "date": "2026-12-10",
+      "difficulty": "Easy",
+      "firstSolvedOn": "2026-12-10",
+      "folderName": "0083-Remove-Duplicates-from-Sorted-List",
+      "language": "Java",
+      "number": 83,
+      "slug": "remove-duplicates-from-sorted-list",
+      "solutionCount": 1,
+      "tags": [
+        "Linked List"
+      ],
+      "title": "Remove Duplicates from Sorted List",
+      "at": 1796933216100
     },
     "125": {
       "attempts": 1,
@@ -121,7 +139,7 @@
         "String"
       ],
       "title": "Valid Palindrome",
-      "at": 1796932880091
+      "at": 1796933216100
     },
     "141": {
       "attempts": 1,
@@ -142,7 +160,7 @@
         "Floyd's Cycle Finding Algorithm"
       ],
       "title": "Linked List Cycle",
-      "at": 1796932880091
+      "at": 1796933216100
     },
     "142": {
       "attempts": 2,
@@ -163,7 +181,7 @@
         "Floyd's Cycle Finding Algorithm"
       ],
       "title": "Linked List Cycle II",
-      "at": 1796932880091
+      "at": 1796933216100
     },
     "151": {
       "attempts": 1,
@@ -182,7 +200,7 @@
         "String"
       ],
       "title": "Reverse Words in a String",
-      "at": 1796932880091
+      "at": 1796933216100
     },
     "160": {
       "attempts": 1,
@@ -202,7 +220,7 @@
         "Two Pointers"
       ],
       "title": "Intersection of Two Linked Lists",
-      "at": 1796932880091
+      "at": 1796933216100
     },
     "237": {
       "attempts": 1,
@@ -220,7 +238,7 @@
         "Linked List"
       ],
       "title": "Delete Node in a Linked List",
-      "at": 1796932880091
+      "at": 1796933216100
     },
     "242": {
       "attempts": 1,
@@ -240,7 +258,7 @@
         "Sorting"
       ],
       "title": "Valid Anagram",
-      "at": 1796932880091
+      "at": 1796933216100
     },
     "344": {
       "attempts": 1,
@@ -259,7 +277,7 @@
         "String"
       ],
       "title": "Reverse String",
-      "at": 1796932880091
+      "at": 1796933216100
     },
     "387": {
       "attempts": 2,
@@ -280,7 +298,7 @@
         "Counting"
       ],
       "title": "First Unique Character in a String",
-      "at": 1796932880091
+      "at": 1796933216100
     },
     "707": {
       "attempts": 1,
@@ -299,7 +317,7 @@
         "Design"
       ],
       "title": "Design Linked List",
-      "at": 1796932880091
+      "at": 1796933216100
     },
     "876": {
       "attempts": 1,
@@ -318,7 +336,7 @@
         "Two Pointers"
       ],
       "title": "Middle of the Linked List",
-      "at": 1796932880091
+      "at": 1796933216100
     },
     "2095": {
       "attempts": 2,
@@ -337,7 +355,7 @@
         "Two Pointers"
       ],
       "title": "Delete the Middle Node of a Linked List",
-      "at": 1796932880091
+      "at": 1796933216100
     },
     "2256": {
       "attempts": 1,
@@ -356,7 +374,7 @@
         "Prefix Sum"
       ],
       "title": "Minimum Average Difference",
-      "at": 1796932880091
+      "at": 1796933216100
     }
   },
   "achievements": {
@@ -380,7 +398,7 @@
   ],
   "bests": {
     "longestStreak": 4,
-    "pushes": 21
+    "pushes": 22
   },
   "identity": {
     "installId": "21e61949-d539-4114-949d-f48cf3e76ed3",
