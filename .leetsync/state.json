@@ -1,9 +1,9 @@
 {
   "v": 1,
-  "updatedAt": 1797187316641,
+  "updatedAt": 1797187616760,
   "devices": {
     "b3e85d48-e146-487b-888c-7346cbde996f": {
-      "lastSeen": 1797187316121
+      "lastSeen": 1797187616146
     }
   },
   "problems": {
@@ -25,7 +25,7 @@
         "Sliding Window"
       ],
       "title": "Longest Substring Without Repeating Characters",
-      "at": 1797187316121
+      "at": 1797187616146
     },
     "13": {
       "attempts": 1,
@@ -45,7 +45,7 @@
         "String"
       ],
       "title": "Roman to Integer",
-      "at": 1797187316121
+      "at": 1797187616146
     },
     "14": {
       "attempts": 1,
@@ -65,7 +65,7 @@
         "Trie"
       ],
       "title": "Longest Common Prefix",
-      "at": 1797187316121
+      "at": 1797187616146
     },
     "19": {
       "attempts": 4,
@@ -84,7 +84,7 @@
         "Two Pointers"
       ],
       "title": "Remove Nth Node From End of List",
-      "at": 1797187316121
+      "at": 1797187616146
     },
     "21": {
       "attempts": 2,
@@ -103,11 +103,11 @@
         "Recursion"
       ],
       "title": "Merge Two Sorted Lists",
-      "at": 1797187316121
+      "at": 1797187616146
     },
     "24": {
-      "attempts": 2,
-      "bestMemory": "42.5 MB (Beats 62%)",
+      "attempts": 3,
+      "bestMemory": "42.6 MB (Beats 27%)",
       "bestRuntime": "0 ms (Beats 100%)",
       "date": "2026-12-13",
       "difficulty": "Medium",
@@ -116,13 +116,13 @@
       "language": "Java",
       "number": 24,
       "slug": "swap-nodes-in-pairs",
-      "solutionCount": 1,
+      "solutionCount": 2,
       "tags": [
         "Linked List",
         "Recursion"
       ],
       "title": "Swap Nodes in Pairs",
-      "at": 1797187316121
+      "at": 1797187616146
     },
     "58": {
       "attempts": 1,
@@ -140,7 +140,7 @@
         "String"
       ],
       "title": "Length of Last Word",
-      "at": 1797187316121
+      "at": 1797187616146
     },
     "61": {
       "attempts": 2,
@@ -159,7 +159,7 @@
         "Two Pointers"
       ],
       "title": "Rotate List",
-      "at": 1797187316121
+      "at": 1797187616146
     },
     "83": {
       "attempts": 1,
@@ -177,7 +177,7 @@
         "Linked List"
       ],
       "title": "Remove Duplicates from Sorted List",
-      "at": 1797187316121
+      "at": 1797187616146
     },
     "86": {
       "attempts": 1,
@@ -196,7 +196,7 @@
         "Two Pointers"
       ],
       "title": "Partition List",
-      "at": 1797187316121
+      "at": 1797187616146
     },
     "125": {
       "attempts": 1,
@@ -215,7 +215,7 @@
         "String"
       ],
       "title": "Valid Palindrome",
-      "at": 1797187316121
+      "at": 1797187616146
     },
     "141": {
       "attempts": 1,
@@ -236,7 +236,7 @@
         "Floyd's Cycle Finding Algorithm"
       ],
       "title": "Linked List Cycle",
-      "at": 1797187316121
+      "at": 1797187616146
     },
     "142": {
       "attempts": 2,
@@ -257,7 +257,7 @@
         "Floyd's Cycle Finding Algorithm"
       ],
       "title": "Linked List Cycle II",
-      "at": 1797187316121
+      "at": 1797187616146
     },
     "148": {
       "attempts": 1,
@@ -279,7 +279,7 @@
         "Merge Sort"
       ],
       "title": "Sort List",
-      "at": 1797187316121
+      "at": 1797187616146
     },
     "151": {
       "attempts": 1,
@@ -298,7 +298,7 @@
         "String"
       ],
       "title": "Reverse Words in a String",
-      "at": 1797187316121
+      "at": 1797187616146
     },
     "160": {
       "attempts": 1,
@@ -318,7 +318,7 @@
         "Two Pointers"
       ],
       "title": "Intersection of Two Linked Lists",
-      "at": 1797187316121
+      "at": 1797187616146
     },
     "237": {
       "attempts": 1,
@@ -336,7 +336,7 @@
         "Linked List"
       ],
       "title": "Delete Node in a Linked List",
-      "at": 1797187316121
+      "at": 1797187616146
     },
     "242": {
       "attempts": 1,
@@ -356,7 +356,7 @@
         "Sorting"
       ],
       "title": "Valid Anagram",
-      "at": 1797187316121
+      "at": 1797187616146
     },
     "328": {
       "attempts": 1,
@@ -374,7 +374,7 @@
         "Linked List"
       ],
       "title": "Odd Even Linked List",
-      "at": 1797187316121
+      "at": 1797187616146
     },
     "344": {
       "attempts": 1,
@@ -393,7 +393,7 @@
         "String"
       ],
       "title": "Reverse String",
-      "at": 1797187316121
+      "at": 1797187616146
     },
     "387": {
       "attempts": 2,
@@ -414,7 +414,7 @@
         "Counting"
       ],
       "title": "First Unique Character in a String",
-      "at": 1797187316121
+      "at": 1797187616146
     },
     "707": {
       "attempts": 1,
@@ -433,7 +433,7 @@
         "Design"
       ],
       "title": "Design Linked List",
-      "at": 1797187316121
+      "at": 1797187616146
     },
     "876": {
       "attempts": 1,
@@ -452,7 +452,7 @@
         "Two Pointers"
       ],
       "title": "Middle of the Linked List",
-      "at": 1797187316121
+      "at": 1797187616146
     },
     "2095": {
       "attempts": 2,
@@ -471,7 +471,7 @@
         "Two Pointers"
       ],
       "title": "Delete the Middle Node of a Linked List",
-      "at": 1797187316121
+      "at": 1797187616146
     },
     "2256": {
       "attempts": 1,
@@ -490,7 +490,7 @@
         "Prefix Sum"
       ],
       "title": "Minimum Average Difference",
-      "at": 1797187316121
+      "at": 1797187616146
     }
   },
   "achievements": {
@@ -520,7 +520,7 @@
   ],
   "bests": {
     "longestStreak": 7,
-    "pushes": 28
+    "pushes": 29
   },
   "identity": {
     "installId": "21e61949-d539-4114-949d-f48cf3e76ed3",
