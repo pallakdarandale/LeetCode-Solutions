@@ -46,7 +46,7 @@
 | 148 | [Sort List](problems/0148-Sort-List) | 🟧 Medium | `Java` | 2026-12-12 |
 | 151 | [Reverse Words in a String](problems/0151-Reverse-Words-in-a-String) | 🟧 Medium | `Java` | 2026-12-04 |
 | 160 | [Intersection of Two Linked Lists](problems/0160-Intersection-of-Two-Linked-Lists) | 🟩 Easy | `Java` | 2026-12-09 |
-| 206 | [Reverse Linked List](problems/0206-Reverse-Linked-List) | 🟩 Easy | `Java` | 2026-12-13 |
+| 206 | [Reverse Linked List](problems/0206-Reverse-Linked-List) | 🟩 Easy | `Java` | 2026-12-22 |
 | 234 | [Palindrome Linked List](problems/0234-Palindrome-Linked-List) | 🟩 Easy | `Java` | 2026-12-14 |
 | 237 | [Delete Node in a Linked List](problems/0237-Delete-Node-in-a-Linked-List) | 🟧 Medium | `Java` | 2026-12-07 |
 | 242 | [Valid Anagram](problems/0242-Valid-Anagram) | 🟩 Easy | `Java` | 2026-12-02 |
